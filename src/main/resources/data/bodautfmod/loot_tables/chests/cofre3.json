@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [{
+    "rolls": { "min": 5, "max": 15 },
+    "entries": [
+      { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 15 },
+      { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 35 },
+      { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 20 },
+      { "type": "minecraft:item", "name": "minecraft:experience_bottle", "weight": 20 },
+      { "type": "minecraft:item", "name": "minecraft:cake", "weight": 10 }
+    ]
+  }]
+}

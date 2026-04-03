@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:chest",
+  "pools": [{
+    "rolls": { "min": 10, "max": 15 },
+    "entries": [
+      { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 10 },
+      { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 60 },
+      { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 30 }
+    ]
+  }]
+}
